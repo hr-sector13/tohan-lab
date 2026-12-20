@@ -1,0 +1,31 @@
+{
+  "name": "登録販売者 分野別ドリル＋模擬試験",
+  "short_name": "登録販売者",
+  "description": "登録販売者 章別ドリル120問＋模擬試験120問 全240問の学習アプリ。漢方77処方・主要成分168成分の付録検索つき",
+  "lang": "ja",
+  "display": "standalone",
+  "scope": "./",
+  "start_url": "./",
+  "theme_color": "#102450",
+  "background_color": "#ffffff",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
